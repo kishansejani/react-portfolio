@@ -1,0 +1,121 @@
+/* App.css - Component Specific Polishing */
+
+.hero {
+  padding-top: 10rem;
+  padding-bottom: 8rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.hero-content {
+  width: 100%;
+  max-width: 1200px;
+}
+
+.hero-title {
+  font-size: clamp(4rem, 12vw, 8.5rem);
+  font-weight: 950;
+  line-height: 0.85;
+  letter-spacing: -0.06em;
+}
+
+.hero-subtitle {
+  font-size: 1.4rem;
+  color: var(--text-secondary);
+  max-width: 700px;
+  margin: 3rem auto;
+  font-weight: 500;
+}
+
+/* Buttons */
+.btn {
+  padding: 1.2rem 3rem;
+  border-radius: 100px;
+  font-weight: 800;
+  font-size: 1rem;
+  transition: var(--transition);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.btn-primary {
+  background: var(--accent-primary);
+  color: white;
+  border: none;
+  box-shadow: 0 10px 30px rgba(37, 99, 235, 0.3);
+}
+
+.btn-primary:hover {
+  background: #1D4ED8;
+  transform: translateY(-5px) scale(1.05);
+  box-shadow: 0 20px 40px rgba(37, 99, 235, 0.4);
+}
+
+/* Navbar Polishing */
+.navbar {
+  padding: 2rem 0;
+}
+
+.navbar.scrolled {
+  padding: 1.2rem 0;
+}
+
+.nav-links {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(20px);
+  padding: 0.8rem 2.5rem;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+}
+
+/* Projects Polishing */
+.projects-grid {
+  gap: 6rem;
+}
+
+.project-card {
+  padding: 4rem;
+  border-radius: 60px;
+}
+
+.project-image-wrapper {
+  border-radius: 40px;
+  box-shadow: 0 30px 60px rgba(0,0,0,0.1);
+}
+
+/* Skills Polishing */
+.skills-grid {
+  gap: 3rem;
+}
+
+.skill-card {
+  padding: 4rem 3rem;
+  border-radius: 50px;
+}
+
+/* Contact Polishing */
+.contact-form {
+  padding: 6rem;
+  border-radius: 80px;
+  box-shadow: 0 40px 100px rgba(0,0,0,0.05);
+}
+
+.form-input {
+  padding: 1.5rem 2rem;
+  border-radius: 24px;
+  font-size: 1.1rem;
+}
+
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 4rem;
+  }
+  .fantastic-card {
+    padding: 6rem 2rem;
+    border-radius: 60px;
+  }
+  .container {
+    padding: 0 1.5rem;
+  }
+}
